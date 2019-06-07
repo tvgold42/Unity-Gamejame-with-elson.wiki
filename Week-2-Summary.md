@@ -29,3 +29,5 @@ pillars of the gameplay  are unknown at the moment but we plan to have the answe
 
 
 we realised we had to get into the mind set of the children, as such we will be researching current child orientated media that revolved about existing inside of the body
+
+we have also realised that no PVE games have a rock paper scissors mechanic that are aimed towards kids, and are mostly side scrolling fighter games, so the switching mechanic is something that we may need to re-design.
