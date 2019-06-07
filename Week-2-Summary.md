@@ -19,3 +19,13 @@ after showing our PowerPoint, we were given a lot of questions that we need to a
 * Whilst wave by wave enemies are a small to medium gameplay loop, what is our large gameplay loop?
 
 We were told that sticking with Asteroids may be the better idea than expanding into a side scrolling idea, but do make sure that we do have some USP's to avoid plagiarism 
+
+On friday we discused a large amount of the artwork that needs to be made for thursday after next, along with assigning who will be making it, and when they will need to be completed by (see Axosoft for more information)
+
+Highscore - large loop
+
+pillars of the gameplay  are unknown at the moment but we plan to have the answer by thursday
+
+
+
+we realised we had to get into the mind set of the children, as such we will be researching current child orientated media that revolved about existing inside of the body
