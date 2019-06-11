@@ -12,3 +12,5 @@ Rennae is currently working on the character assets for the player character, an
 ##First wave of playtesting
 
 We sent the game out to a few people to ask them about the control scheme. the main bit of feedback is that the turning needed adjusting, there was one person that seemed to be confused about the control scheme, so we need to make sure that the tutorial is clear about how to play.
+
+There was a raised point that the current vision for the game is currently quite ambiguous, we have had Sion come in and inform us that the ambiguity of development is normal, but from now going forward we have to make sure that everybody is on the same page for every detail in the game.
