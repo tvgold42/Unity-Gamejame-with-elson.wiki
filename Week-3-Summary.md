@@ -9,7 +9,7 @@ Jack had finished a physically drawn version of the bad guy, and will be working
 Rennae is currently working on the character assets for the player character, and should be able to finish the work by next week.
 
 
-##First wave of playtesting
+## First wave of playtesting
 
 We sent the game out to a few people to ask them about the control scheme. the main bit of feedback is that the turning needed adjusting, there was one person that seemed to be confused about the control scheme, so we need to make sure that the tutorial is clear about how to play.
 
