@@ -1,3 +1,5 @@
+
+## Standup Meeting
 we started the week with the stand up meeting, as we went around the room we talked about what we did and what we would be working on
 
 Jack had finished a proof of concept version of the background assets, that have been handed off to Nathen, who has been able to implement them in game.
