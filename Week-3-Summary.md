@@ -7,3 +7,8 @@ Jack had finished a proof of concept version of the background assets, that have
 Jack had finished a physically drawn version of the bad guy, and will be working on getting a version finished by Thursday, this is not a hard deadline but one that if completed means that it could be put into the PowerPoint for Thursday. He has also finished a wire-frame of the UI, during the stand up meeting we talked about a few changes that could be made in order to be ready for in game implementation, which has been given to Nathen, which he has already been able to do.
 
 Rennae is currently working on the character assets for the player character, and should be able to finish the work by next week.
+
+
+##First wave of playtesting
+
+We sent the game out to a few people to ask them about the control scheme. the main bit of feedback is that the turning needed adjusting, there was one person that seemed to be confused about the control scheme, so we need to make sure that the tutorial is clear about how to play.
