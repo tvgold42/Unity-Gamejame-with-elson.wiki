@@ -1,0 +1,7 @@
+we started the week with the stand up meeting, as we went around the room we talked about what we did and what we would be working on
+
+Jack had finished a proof of concept version of the background assets, that have been handed off to Nathen, who has been able to implement them in game.
+
+Jack had finished a physically drawn version of the bad guy, and will be working on getting a version finished by Thursday, this is not a hard deadline but one that if completed means that it could be put into the PowerPoint for Thursday. He has also finished a wire-frame of the UI, during the stand up meeting we talked about a few changes that could be made in order to be ready for in game implementation, which has been given to Nathen, which he has already been able to do.
+
+Rennae is currently working on the character assets for the player character, and should be able to finish the work by next week.
