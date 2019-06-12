@@ -18,3 +18,7 @@ There was a raised point that the current vision for the game is currently quite
 Something else that was mentioned was that the game was "2 dimensional" and may want another mechanic to make the player switch from one type to another.
 
 animating the tube would be an amazing feature but so far looks fantastic as far as it is, so is not needed for the game at this current state.
+
+### Wednesday
+
+We started by testing out a new control system that most preferred over the old system, along with getting Jack setup to change the main blood vessel to have holes so blood cells can go in and out of them. Callum has finished one of the characters and is currently working on putting them in game at the moment. Unfortunately, Elson was ill and was unable to turn up today, however, has promised to work on the PowerPoint.
