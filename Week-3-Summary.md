@@ -22,3 +22,5 @@ animating the tube would be an amazing feature but so far looks fantastic as far
 ### Wednesday
 
 We started by testing out a new control system that most preferred over the old system, along with getting Jack setup to change the main blood vessel to have holes so blood cells can go in and out of them. Callum has finished one of the characters and is currently working on putting them in game at the moment. Unfortunately, Elson was ill and was unable to turn up today, however, has promised to work on the PowerPoint.
+
+after showing the game to more people the feedback was that the controls although good, are a little quick, the shooting speed is a little slow, and the switching UI needs to be improved.
