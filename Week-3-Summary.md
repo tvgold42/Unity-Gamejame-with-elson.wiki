@@ -1,5 +1,5 @@
 
-## Standup Meeting
+## Stand-up Meeting
 we started the week with the stand up meeting, as we went around the room we talked about what we did and what we would be working on
 
 Jack had finished a proof of concept version of the background assets, that have been handed off to Nathen, who has been able to implement them in game.
@@ -24,3 +24,10 @@ animating the tube would be an amazing feature but so far looks fantastic as far
 We started by testing out a new control system that most preferred over the old system, along with getting Jack setup to change the main blood vessel to have holes so blood cells can go in and out of them. Callum has finished one of the characters and is currently working on putting them in game at the moment. Unfortunately, Elson was ill and was unable to turn up today, however, has promised to work on the PowerPoint.
 
 after showing the game to more people the feedback was that the controls although good, are a little quick, the shooting speed is a little slow, and the switching UI needs to be improved.
+
+## Thursday
+
+### Pre-PowerPoint
+
+One issue that occurred overnight is that the aiming system seemed to break overnight, which took a while to fix. Whilst Nathen had worked on implementing a game over screen and highscore board, the files appear to had been lost, so the code was re-created. We then took a small ammount of time to merge the build that Alisdair was working on into the master branch that Nathen had worked on. We had a large talk about how the player character should look, and came to a decision that will be implemented into the game, along with a gun to indicate which way the player is aiming. Jack continued working on an updated model for the blood vessel in order to allow blood cells to enter and animate in the background. 
+
