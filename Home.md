@@ -1,8 +1,8 @@
 Welcome to the CellZoids wiki!
 
 # Main Body
-X Statement:
-Elevator Statement
+X Statement: Be the cure
+Elevator Statement: On the front lines of the immune system there's a daily offensive from deadly pathogens, are you ready to take up arms against them, are you ready to be the cure!
 Razor Statement: Asteroids set in the human body
 
 Pillars of Design
