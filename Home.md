@@ -1,6 +1,12 @@
 Welcome to the Unity-Gamejame-with-elson wiki!
 
-# Weekly Summary
+#Main Body
+X Statement:
+Elevator Statement
+Razor Statement: Asteroids set in the human body
+
+
+# Weekly Summary's
 
 [Week 1 Summary](https://github.com/tvgold42/Unity-Gamejame-with-elson/wiki/Week-1-summary)
 
