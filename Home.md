@@ -8,9 +8,9 @@ USP:
 * Travel in the minuscule world of the human body
 * Join the fight against the celldroids
 
-Pillars of Design
-Moving and shooting in a fast paced envirment
-Racing against the clock in order 
+Pillars of Design:
+* Moving and shooting in a fast paced environment
+* Racing against the clock in order 
 
 # Weekly Summary's
 
