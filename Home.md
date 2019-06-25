@@ -12,6 +12,10 @@ Pillars of Design:
 * Moving and shooting in a fast paced environment
 * Racing against the clock in order 
 
+## Gameplay overview
+
+
+
 # Weekly Summary's
 
 [Week 1 Summary](https://github.com/tvgold42/Unity-Gamejame-with-elson/wiki/Week-1-summary)
