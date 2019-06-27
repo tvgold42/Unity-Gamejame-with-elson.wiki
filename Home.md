@@ -22,29 +22,32 @@ Asteroids inside the human body
 * Fast paced gameplay – dealing with a barrage of enemies of different sizes and types forcing precision movement 
 
 ## Triforce overview
-Core mechanics
+
 ### Interactivity
-Players interact with the game by controlling the player character's movements using the W, A, S and D keys and by using the mouse to control where he aims his weapon, using the left mouse button to fire. Indicators will be used to show the player that a shot has been fired, such as sound effects, bullet/laser assets and subtle indicators like screenshake. Enemy characters will have their own distinct patterns and behaviours and will only show these to player by performing them. The enemy behaviours are as follows:
-
- 
-
-An enemy that moves from its spawn point to the centre of the room, then fires eight projectiles simultaneously at 45 degree angles of separation, then after a set amount of time, continuing to fire these projectiles
-An enemy that heads towards the player, then self destructs once it's in a certain range 
-A smaller enemy that attacks in swarms, constantly following the player and delivering less damage than other characters 
-An enemy that pauses for a second before flying towards the player, only stopping when he hits a wall or obstacle, then repeating that process 
-An enemy that moves a short distance towards the player, shoots one projectile at the player and then repeats that process 
-An enemy that moves diagonally and constantly around the level, similar to the screensaver on a DVD player
+You interact with the game by controlling with WASD keys and using the mouse to control the aim left mouse button for firing. Y shaped purple bullets will be shot out the gun a squishy sound for feedback. Enemys will have distinct behaviors to target  the player.
 
 ## Story Synopsis
 Evil pathogens called Celldroids are invading your body. Alone Mono(cyte), the last white cell, is the last line of defence. Mono’s task to purge the body of this evil, and prevent the common cold.
 
 ## 60 Second Gameplay example
-Paste Video here
+
+https://mailbcuac-my.sharepoint.com/:v:/g/personal/alisdair_blackshaw_mail_bcu_ac_uk/ESBH9OH1PpJIjBaEVhN7OzYBqM8UCQRK0VivQXSI5Pt3Iw?e=Avepks
 
 ## Core Game Mechanics
 
 Player Character
 Mono a white blood cell situated in the human body armed with his trusty T-cell cannon. It is his job to rid the body of the harmful Celldroids.
+ 
+Enemies
+Celldroids the cold bearing pathogens infecting the body they multiply at a magnificent rate and if unchecked will wreak havoc. They are currently 3 types of Celldroid:
+
+Swarmers – these are the weakest pathogens only taking one hit to destroy don’t let this fool you as they are both fast and plentiful dodging them could become a nightmare
+
+Shooters – As it name implies they have the purpose of shooting harmful substances that could prove lethal to Mono
+ 
+Mother – Takes 4 hits to kill but its true power is spawning shooters upon death.
+
+
 
 
 
