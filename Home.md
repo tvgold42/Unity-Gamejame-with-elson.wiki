@@ -29,9 +29,7 @@ You interact with the game by controlling with WASD keys and using the mouse to 
 ## Story Synopsis
 Evil pathogens called Celldroids are invading your body. Alone Mono(cyte), the last white cell, is the last line of defence. Mono’s task to purge the body of this evil, and prevent the common cold.
 
-## 60 Second Gameplay example
-
-https://mailbcuac-my.sharepoint.com/:v:/g/personal/alisdair_blackshaw_mail_bcu_ac_uk/ESBH9OH1PpJIjBaEVhN7OzYBqM8UCQRK0VivQXSI5Pt3Iw?e=Avepks
+[60 Second Gameplay example](https://mailbcuac-my.sharepoint.com/:v:/g/personal/alisdair_blackshaw_mail_bcu_ac_uk/ESBH9OH1PpJIjBaEVhN7OzYBqM8UCQRK0VivQXSI5Pt3Iw?e=Avepks)
 
 ## Core Game Mechanics
 
