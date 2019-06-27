@@ -6,11 +6,25 @@ Elevator Statement: On the front lines of the immune system there's a daily offe
 Razor Statement: Asteroids set in the human body
 USP:
 * Travel in the minuscule world of the human body
-* Join the fight against the celldroids
+* Join the fight against the cellZroids
 
-Pillars of Design:
-* Moving and shooting in a fast paced environment
-* Racing against the clock in order 
+Product Overview
+X-Statement
+Are you ready to be the cure!
+
+Elevator Statement
+On the front lines of the immune system there’s a daily offensive from deadly pathogens are you ready to take up arms against them, are you ready to be the cure.
+
+Razor Statement
+Asteroids inside the human body
+Unique Selling Points
+“Travel in the minuscule world of the human body”
+“Join the fight against the celldroids”
+“And learn along the way”
+
+Pillars Of Design
+Time management – Playing with an eye on the clock clearing the game as quickly as possible.
+Fast paced gameplay – dealing with a barrage of enemies of different sizes and types forcing precision movement 
 
 ## Gameplay overview
 
